@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <img src="./assets/banner-light.svg" alt="DevSys Code — Derlys Alvarado · Desarrollador Web Full Stack + IA" width="100%">
+    <img src="./assets/banner-light.svg" alt="DevSys Code — Daniel Alvarado · Desarrollador Web Full Stack + IA" width="100%">
   </picture>
 </p>
 
@@ -21,7 +21,7 @@
 
 ---
 
-Soy **Derlys Alvarado**, Analista de Sistemas por la [Universidad Centroccidental Lisandro Alvarado (UCLA)](https://www.ucla.edu.ve/). Desde **Villa de Cura, Estado Aragua, Venezuela**, diseño y construyo aplicaciones web de extremo a extremo, con un enfoque en sistemas SaaS, automatización e inteligencia artificial.
+Soy **Daniel Alvarado**, Analista de Sistemas por la [Universidad Centroccidental Lisandro Alvarado (UCLA)](https://www.ucla.edu.ve/). Desde **Villa de Cura, Estado Aragua, Venezuela**, diseño y construyo aplicaciones web de extremo a extremo, con un enfoque en sistemas SaaS, automatización e inteligencia artificial.
 
 ### Stack
 
