@@ -45,7 +45,7 @@ Soy **Daniel Alvarado**, Analista de Sistemas por la [Universidad Centroccidenta
 ### Qué hago
 
 - **Desarrollo Web Full Stack.** APIs y aplicaciones completas: backend con Django, NestJS y FastAPI (Python y Node.js); frontend con React, Vue y Angular (HTML5, CSS, JavaScript y TypeScript).
-- **IA y agent skills.** Desarrollo asistido por agentes, combinando skills de repositorios, skills personalizadas e ingeniería de prompts.
+- **IA y agentes.** Trabajo con agentes de IA usando skills de la comunidad y skills propias, junto con ingeniería de prompts, para acelerar el desarrollo.
 - **Automatización con n8n.** Flujos que integran servicios, APIs y procesos de negocio.
 
 ### Destacados
@@ -53,7 +53,6 @@ Soy **Daniel Alvarado**, Analista de Sistemas por la [Universidad Centroccidenta
 - **[Portafolio y CV](https://devsys-code.github.io/)** — sitio con tema claro y oscuro, en español e inglés, y curriculum en PDF.
 - **SaaS Starter** — plantilla pública multi-tenant (NestJS + React) para arrancar sistemas SaaS. *Próximamente en GitHub.*
 - **FAST** — plataforma logística courier, multi-organización, en fase final sobre VPS. *Proyecto privado.*
-- **Skills propias** — `nestjs-crud` y `react-crud`, para generar módulos CRUD con agentes de IA. *En desarrollo.*
 
 <p align="center">
   <picture>
